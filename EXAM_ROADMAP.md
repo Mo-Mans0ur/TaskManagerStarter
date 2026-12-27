@@ -18,6 +18,7 @@ Find `TODO Q2`.
 - Call `viewModel.addTask(...)`.
 - Clear the input after a valid add.
 - Connect each task checkbox to `viewModel.updateTaskCompletion(...)`.
+---
 
 ## Q3 – ViewModel and repository operations (25 points)
 **Files:** `data/TaskRepository.kt`, `viewmodel/TaskViewModel.kt`
@@ -28,6 +29,8 @@ Find `TODO Q3` in both files.
 - Call repository operations from the ViewModel using `viewModelScope`.
 - Keep repository access out of composable functions.
 
+done
+
 ## Q4 – Coroutines and Flow (20 points)
 **Files:** `data/TaskRepository.kt`, `viewmodel/TaskViewModel.kt`
 
@@ -37,6 +40,8 @@ Find `TODO Q4` in both files.
 - Update the UI state when a new list is emitted.
 - Set the loading state to false after the first data emission.
 
+done
+
 ## Q5 – UI states (10 points)
 **File:** `ui/TaskScreen.kt`
 
@@ -44,6 +49,9 @@ Find `TODO Q5`.
 - Show a loading indicator while `uiState.isLoading` is true.
 - Show an empty-state message if loading has finished and there are no tasks.
 - Show the task list when tasks are available.
+
+done
+
 
 ## Supplied files – do not spend exam time rewriting these
 - `data/Task.kt`

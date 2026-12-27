@@ -97,17 +97,42 @@ fun TaskScreenContent(
             when {
                 uiState.isLoading -> {
                     // TODO Q5-1: Display a CircularProgressIndicator.
+                    CircularProgressIndicator(
+                        modifier = Modifier.align(Alignment.CenterHorizontally)
+                    )
                 }
 
                 uiState.tasks.isEmpty() -> {
                     // TODO Q5-2: Display a helpful message that there are no tasks.
+                    Text(
+                        text = "No tasks available. Add a new task to get started!",
+                        modifier = Modifier.align(Alignment.CenterHorizontally)
+                    )
                 }
 
                 else -> {
                     // TODO Q1-1: Display uiState.tasks in a LazyColumn.
                     // Reuse TaskItem for every row.
+                    LazyColumn(
+                        modifier = Modifier.fillMaxSize()
+                    ) {
+                        items(
+                            items = uiState.tasks,
+                            key = { task -> task.id }
+                        ) { task ->
+                            TaskItem(
+                                task = task,
+                                onCompletionChange = { newCompletionValue ->
+                                    onTaskCompletionChange(task.id, newCompletionValue)
+                                }
+                            )
+                        }
+                    }
                     // TODO Q2-2: Pass a callback that calls
                     // onTaskCompletionChange(task.id, newCompletionValue).
+
+
+
                 }
             }
         }

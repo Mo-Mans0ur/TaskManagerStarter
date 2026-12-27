@@ -21,7 +21,8 @@ import edu.yeditepe.acm431.taskmanager.data.Task
 @Composable
 fun TaskItem(
     task: Task,
-    onCompletionChanged: (Boolean) -> Unit
+    onCompletionChanged: (Boolean) -> Unit,
+    onCompletionChange: Function<Unit>
 ) {
     Card(
         modifier = Modifier
